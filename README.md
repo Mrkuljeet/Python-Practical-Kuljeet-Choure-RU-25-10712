@@ -1,7 +1,7 @@
 # Python Programming Practical Assignment
 
 - **Name:** Kuljeet Choure
-- **Roll Number:** RU-25-10712
+- **ERP ID :** RU-25-10712
 - **Repository:** `Python-Practical-Kuljeet-Choure-RU-25-10712`
 
 ## Attempted Practicals (2 per Unit)
