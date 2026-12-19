@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Structured Data ETL Report</title>
+  <style>
+    body { font-family: 'Segoe UI', Arial, sans-serif; margin: 32px; background: #f4f6f9; color: #1e293b; }
+    .container { max-width: 920px; margin: auto; background: #ffffff; padding: 28px; border-radius: 10px; box-shadow: 0 4px 14px rgba(0,0,0,0.08); }
+    h1 { margin-top: 0; color: #0f172a; border-bottom: 2px solid #2563eb; padding-bottom: 10px; }
+    h2 { color: #1e40af; margin-top: 26px; }
+    .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 18px 0; }
+    .card { background: #eff6ff; border-left: 4px solid #2563eb; padding: 12px 14px; border-radius: 6px; }
+    .card small { color: #475569; display: block; }
+    .card strong { font-size: 1.25rem; color: #0f172a; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid #e2e8f0; text-align: left; }
+    th { background: #1e293b; color: #ffffff; }
+    tr:nth-child(even) { background: #f8fafc; }
+    .badge { background: #dcfce7; color: #166534; padding: 3px 8px; border-radius: 12px; font-size: 0.85rem; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Structured Data ETL Pipeline Report</h1>
+    <p>Filter Criteria: <strong>Score &ge; 75.0</strong> and <strong>Status = Active</strong></p>
+    <div class="cards">
+      <div class="card"><small>Total Records</small><strong>12</strong></div>
+      <div class="card"><small>Filtered Records</small><strong>8</strong></div>
+      <div class="card"><small>Overall Mean</small><strong>79.75</strong></div>
+      <div class="card"><small>Min / Max Score</small><strong>64.0 / 93.0</strong></div>
+    </div>
+    <h2>Branch-Wise Summary Statistics</h2>
+    <table>
+      <thead><tr><th>Branch</th><th>Count</th><th>Mean</th><th>Min</th><th>Max</th></tr></thead>
+      <tbody><tr><td>CSE</td><td>4</td><td>84.50</td><td>76.0</td><td>91.5</td></tr>
+<tr><td>ECE</td><td>3</td><td>73.67</td><td>69.0</td><td>79.5</td></tr>
+<tr><td>IT</td><td>3</td><td>85.17</td><td>74.5</td><td>93.0</td></tr>
+<tr><td>ME</td><td>2</td><td>71.25</td><td>64.0</td><td>78.5</td></tr></tbody>
+    </table>
+    <h2>Filtered Qualifying Records</h2>
+    <table>
+      <thead><tr><th>ID</th><th>Name</th><th>Branch</th><th>Score</th><th>Status</th></tr></thead>
+      <tbody><tr><td>S101</td><td>Kuljeet Choure</td><td>CSE</td><td>91.5</td><td><span class='badge'>Active</span></td></tr>
+<tr><td>S102</td><td>Ananya Sharma</td><td>CSE</td><td>86.0</td><td><span class='badge'>Active</span></td></tr>
+<tr><td>S104</td><td>Priya Nair</td><td>IT</td><td>88.0</td><td><span class='badge'>Active</span></td></tr>
+<tr><td>S106</td><td>Sneha Patel</td><td>ECE</td><td>79.5</td><td><span class='badge'>Active</span></td></tr>
+<tr><td>S107</td><td>Vikram Joshi</td><td>CSE</td><td>76.0</td><td><span class='badge'>Active</span></td></tr>
+<tr><td>S108</td><td>Neha Kulkarni</td><td>IT</td><td>93.0</td><td><span class='badge'>Active</span></td></tr>
+<tr><td>S109</td><td>Arjun Mehta</td><td>ME</td><td>78.5</td><td><span class='badge'>Active</span></td></tr>
+<tr><td>S112</td><td>Pooja Iyer</td><td>CSE</td><td>84.5</td><td><span class='badge'>Active</span></td></tr></tbody>
+    </table>
+  </div>
+</body>
+</html>

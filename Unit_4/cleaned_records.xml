@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<StudentETLReport>
+  <SummaryStatistics>
+    <total_records>12</total_records>
+    <filtered_count>8</filtered_count>
+    <threshold>75.0</threshold>
+    <overall_mean>79.75</overall_mean>
+    <overall_min>64.0</overall_min>
+    <overall_max>93.0</overall_max>
+    <GroupStatistics>
+      <Branch name="CSE">
+        <count>4</count>
+        <mean>84.5</mean>
+        <min>76.0</min>
+        <max>91.5</max>
+      </Branch>
+      <Branch name="ECE">
+        <count>3</count>
+        <mean>73.67</mean>
+        <min>69.0</min>
+        <max>79.5</max>
+      </Branch>
+      <Branch name="IT">
+        <count>3</count>
+        <mean>85.17</mean>
+        <min>74.5</min>
+        <max>93.0</max>
+      </Branch>
+      <Branch name="ME">
+        <count>2</count>
+        <mean>71.25</mean>
+        <min>64.0</min>
+        <max>78.5</max>
+      </Branch>
+    </GroupStatistics>
+  </SummaryStatistics>
+  <FilteredRecords>
+    <Student id="S101">
+      <Name>Kuljeet Choure</Name>
+      <Branch>CSE</Branch>
+      <Score>91.5</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="S102">
+      <Name>Ananya Sharma</Name>
+      <Branch>CSE</Branch>
+      <Score>86.0</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="S104">
+      <Name>Priya Nair</Name>
+      <Branch>IT</Branch>
+      <Score>88.0</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="S106">
+      <Name>Sneha Patel</Name>
+      <Branch>ECE</Branch>
+      <Score>79.5</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="S107">
+      <Name>Vikram Joshi</Name>
+      <Branch>CSE</Branch>
+      <Score>76.0</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="S108">
+      <Name>Neha Kulkarni</Name>
+      <Branch>IT</Branch>
+      <Score>93.0</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="S109">
+      <Name>Arjun Mehta</Name>
+      <Branch>ME</Branch>
+      <Score>78.5</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="S112">
+      <Name>Pooja Iyer</Name>
+      <Branch>CSE</Branch>
+      <Score>84.5</Score>
+      <Status>Active</Status>
+    </Student>
+  </FilteredRecords>
+</StudentETLReport>

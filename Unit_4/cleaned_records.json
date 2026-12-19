@@ -1,0 +1,98 @@
+{
+    "metadata": {
+        "source": "student_records.csv",
+        "filter_rule": "Score >= 75.0 and Status == Active"
+    },
+    "summary_statistics": {
+        "total_records": 12,
+        "threshold": 75.0,
+        "overall_mean": 79.75,
+        "overall_min": 64.0,
+        "overall_max": 93.0,
+        "group_statistics": {
+            "CSE": {
+                "count": 4,
+                "mean": 84.5,
+                "min": 76.0,
+                "max": 91.5
+            },
+            "ECE": {
+                "count": 3,
+                "mean": 73.67,
+                "min": 69.0,
+                "max": 79.5
+            },
+            "IT": {
+                "count": 3,
+                "mean": 85.17,
+                "min": 74.5,
+                "max": 93.0
+            },
+            "ME": {
+                "count": 2,
+                "mean": 71.25,
+                "min": 64.0,
+                "max": 78.5
+            }
+        },
+        "filtered_count": 8
+    },
+    "filtered_records": [
+        {
+            "ID": "S101",
+            "Name": "Kuljeet Choure",
+            "Branch": "CSE",
+            "Score": 91.5,
+            "Status": "Active"
+        },
+        {
+            "ID": "S102",
+            "Name": "Ananya Sharma",
+            "Branch": "CSE",
+            "Score": 86.0,
+            "Status": "Active"
+        },
+        {
+            "ID": "S104",
+            "Name": "Priya Nair",
+            "Branch": "IT",
+            "Score": 88.0,
+            "Status": "Active"
+        },
+        {
+            "ID": "S106",
+            "Name": "Sneha Patel",
+            "Branch": "ECE",
+            "Score": 79.5,
+            "Status": "Active"
+        },
+        {
+            "ID": "S107",
+            "Name": "Vikram Joshi",
+            "Branch": "CSE",
+            "Score": 76.0,
+            "Status": "Active"
+        },
+        {
+            "ID": "S108",
+            "Name": "Neha Kulkarni",
+            "Branch": "IT",
+            "Score": 93.0,
+            "Status": "Active"
+        },
+        {
+            "ID": "S109",
+            "Name": "Arjun Mehta",
+            "Branch": "ME",
+            "Score": 78.5,
+            "Status": "Active"
+        },
+        {
+            "ID": "S112",
+            "Name": "Pooja Iyer",
+            "Branch": "CSE",
+            "Score": 84.5,
+            "Status": "Active"
+        }
+    ]
+}
